@@ -8,6 +8,7 @@
   },
   "ota": {
     "latestBundleVersion": "2.5.001",
-    "bundleUrl": "https://rob1trinidad.github.io/linfa-releases/ota-latest.zip"
+    "bundleUrl": "https://rob1trinidad.github.io/linfa-releases/ota-latest.zip",
+    "sha256": "e3e87d68de3c14a246265bca791fb8470a0e4285c92a0cf93f8829e8e38106b5"
   }
 }
