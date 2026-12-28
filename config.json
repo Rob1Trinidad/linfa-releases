@@ -1,14 +1,14 @@
 {
   "native": {
     "minRequiredVersion": "2.0.0",
-    "latestVersion": "2.5.010",
+    "latestVersion": "2.5.011",
     "killSwitchActive": false,
     "message": "È richiesto un aggiornamento strutturale obbligatorio per continuare a utilizzare Linfa. In caso di errore durante l'installazione del pacchetto, disinstalla la versione precedente e reinstalla il nuovo file: tutti i tuoi dati e il tuo portafoglio rimangono al sicuro e immediatamente ripristinabili tramite Google Drive o file di backup locale.",
     "downloadUrl": "https://github.com/Rob1Trinidad/linfa-releases/releases/latest/download/Linfa.apk"
   },
   "ota": {
-    "latestBundleVersion": "2.5.010",
+    "latestBundleVersion": "2.5.011",
     "bundleUrl": "https://rob1trinidad.github.io/linfa-releases/ota-latest.zip",
-    "sha256": "4bb4326b338b08bfa3c0cb888e29f288753fc6babb160736bb8079bb2a1de445"
+    "sha256": "133fc8ccf4af5b8af9d11ebd7e69ee09fc1902343509af9465ae29d27a26c084"
   }
 }
